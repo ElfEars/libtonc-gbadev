@@ -15,23 +15,30 @@
 
 /*!	\defgroup grpNocash no$gba debugging
 	\ingroup grpCore
-	The non-freeware versions of no$gba have window to which you 
-	can output messages for debugging purposes. These functions allow 
+	The non-freeware versions of no$gba have window to which you
+	can output messages for debugging purposes. These functions allow
 	you to work with that.
 */
 
 
-/*! \addtogroup grpNocash	*/
-/*!	\{	*/
+/*! \addtogroup grpNocash
+	\{
+*/
 
 // --------------------------------------------------------------------
-// GLOBALS 
+// CONSTANTS
 // --------------------------------------------------------------------
 
-extern EWRAM_DATA char nocash_buffer[80];
+#define NOCASH_BUF_SIZE 81
 
 // --------------------------------------------------------------------
-// PROTOTYPES 
+// GLOBALS
+// --------------------------------------------------------------------
+
+extern EWRAM_DATA char nocash_buffer[NOCASH_BUF_SIZE];
+
+// --------------------------------------------------------------------
+// PROTOTYPES
 // --------------------------------------------------------------------
 
 //!	Output a string to no$gba debugger.
